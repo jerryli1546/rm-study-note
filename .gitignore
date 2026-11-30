@@ -1,0 +1,17 @@
+# CMake / C / C++ build artifacts
+build/
+cmake-build-*/
+CMakeCache.txt
+CMakeFiles/
+*.exe
+*.o
+*.obj
+*.a
+*.lib
+*.dll
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
